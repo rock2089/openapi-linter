@@ -70,5 +70,9 @@
       "@oclif/plugin-help",
       "@oclif/plugin-plugins"
     ]
+  },
+  "homepage": "https://github.com/superfaceai/openapi-linter",
+  "bugs": {
+    "url": "https://github.com/superfaceai/openapi-linter/issues"
   }
 }
